@@ -27,7 +27,7 @@
 
 | | Project | What it does | Built with |
 |:-:|---|---|---|
-| 💤 | [**Sleep Guard**](https://github.com/eunbipark0223-max/sleep_detector) | AI drowsy-driving detection & safety alert app (final project, team of 5) | Flutter · FastAPI · PyTorch · MediaPipe · LangChain |
+| 💤 | [**Sleep Guard**](https://github.com/eunbipark0223-max/sleep_detector) | AI drowsy-driving detection & safety alert app | Flutter · FastAPI · PyTorch · MediaPipe · LangChain |
 | 🚲 | [**Seoul Bike**](https://github.com/kwu-kdt-ai/seoul_bike) | Demand forecasting & rebalancing dashboard for Seoul's public bikes | FastAPI · MySQL · XGBoost · LightGBM · MLflow |
 | 🔮 | [**PaljaPick**](https://github.com/champ-py-bigdata/paljapick) | Saju (Korean fortune) counseling chatbot | Django · PostgreSQL · OpenAI · Docker |
 
