@@ -1,16 +1,14 @@
-<!-- 🎨 팔레트 (프로필 사진에서 추출)
-  sky      #DBEBF8  →  진한 버전 #9CC3EC
-  pink     #FAEDF7  →  진한 버전 #F2B5D4
-  lavender #F3E9FC  →  진한 버전 #C3AEEF
+<!-- 🎨 Palette (taken from my profile picture)
+  sky      #DBEBF8  →  deeper #9CC3EC
+  pink     #FAEDF7  →  deeper #F2B5D4
+  lavender #F3E9FC  →  deeper #C3AEEF
   cream    #F9F8F3
-  글자색    #7A86B8 (파스텔 위에서도 읽히는 톤)
+  text     #7A86B8
 -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:DBEBF8,50:FAEDF7,100:E6DCFA&text=Hi,%20I'm%20Suyeon%20☁️&fontColor=7A86B8&fontSize=44&fontAlignY=38&desc=syeonris72&descAlignY=58&descSize=18" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=600&size=20&duration=3000&pause=800&color=B9A3E8&center=true&vCenter=true&width=460&lines=AI+%26+Big+Data+%EB%A5%BC+%EA%B3%B5%EB%B6%80%ED%95%98%EA%B3%A0+%EC%9E%88%EC%96%B4%EC%9A%94;%EC%B2%9C%EC%B2%9C%ED%9E%88%2C+%EA%BE%B8%EC%A4%80%ED%9E%88+%E2%9C%A8" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:DBEBF8,50:FAEDF7,100:E6DCFA&text=Hi,%20I'm%20Suyeon%20☁️&fontColor=7A86B8&fontSize=44&fontAlignY=38&desc=%40syeonris72&descAlignY=58&descSize=18" width="100%" />
 
 </div>
 
@@ -18,30 +16,77 @@
 
 ### 🫧 About me
 
-- 🌷 AI · 빅데이터를 공부하고 있어요
-- 🌙 지금 배우는 것: Python, 데이터 분석, 머신러닝
-- ☁️ 관심 있는 것: _여기에 자유롭게 적어주세요_
-- 💌 연락: _이메일이나 블로그 링크_
+- 🌷 Studying AI & Big Data
+- 🌙 Currently learning: Python, data analysis, machine learning
+- ☁️ Interested in: _write your interests here_
+- 💌 Reach me at: _your email or blog link_
 
 <br>
 
 ### 🎀 Tech Stack
 
+**Languages**  
 <p>
   <img src="https://img.shields.io/badge/Python-9CC3EC?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jupyter-F2B5D4?style=for-the-badge&logo=jupyter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-C3AEEF?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-9CC3EC?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F2B5D4?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F2B5D4?style=for-the-badge&logo=javascript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Dart-C3AEEF?style=for-the-badge&logo=dart&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-9CC3EC?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS-F2B5D4?style=for-the-badge&logo=css&logoColor=white" />
+</p>
+
+**AI · Machine Learning**  
+<p>
+  <img src="https://img.shields.io/badge/PyTorch-C3AEEF?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/scikit--learn-9CC3EC?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/XGBoost-F2B5D4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LightGBM-C3AEEF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MLflow-9CC3EC?style=for-the-badge&logo=mlflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenCV-F2B5D4?style=for-the-badge&logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/MediaPipe-C3AEEF?style=for-the-badge&logo=mediapipe&logoColor=white" />
+</p>
+
+**LLM**  
+<p>
+  <img src="https://img.shields.io/badge/LangChain-9CC3EC?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenAI%20API-F2B5D4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Gemini-C3AEEF?style=for-the-badge&logo=googlegemini&logoColor=white" />
+</p>
+
+**Data**  
+<p>
+  <img src="https://img.shields.io/badge/Pandas-9CC3EC?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-F2B5D4?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jupyter-C3AEEF?style=for-the-badge&logo=jupyter&logoColor=white" />
+</p>
+
+**Backend · Database**  
+<p>
+  <img src="https://img.shields.io/badge/FastAPI-9CC3EC?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Django-F2B5D4?style=for-the-badge&logo=django&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLAlchemy-C3AEEF?style=for-the-badge&logo=sqlalchemy&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-9CC3EC?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-F2B5D4?style=for-the-badge&logo=postgresql&logoColor=white" />
+</p>
+
+**App**  
+<p>
+  <img src="https://img.shields.io/badge/Flutter-C3AEEF?style=for-the-badge&logo=flutter&logoColor=white" />
+</p>
+
+**DevOps · Tools**  
+<p>
+  <img src="https://img.shields.io/badge/Docker-9CC3EC?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-F2B5D4?style=for-the-badge&logo=githubactions&logoColor=white" />
+  <img src="https://img.shields.io/badge/Railway-C3AEEF?style=for-the-badge&logo=railway&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-9CC3EC?style=for-the-badge&logo=git&logoColor=white" />
 </p>
 
 <br>
 
-### 📊 GitHub Stats
+### 📊 GitHub Streak
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=syeonris72&show_icons=true&hide_border=true&bg_color=20,DBEBF8,FAEDF7,F3E9FC&title_color=9C86DC&icon_color=F2A7CB&text_color=7A86B8&border_radius=16" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=syeonris72&layout=compact&hide_border=true&bg_color=20,DBEBF8,FAEDF7,F3E9FC&title_color=9C86DC&text_color=7A86B8&border_radius=16" />
+  <img src="https://streak-stats.demolab.com?user=syeonris72&hide_border=true&border_radius=16&background=20,DBEBF8,FAEDF7,F3E9FC&ring=C3AEEF&fire=F2A7CB&currStreakNum=7A86B8&sideNums=7A86B8&currStreakLabel=9C86DC&sideLabels=9C86DC&dates=9AA3C7&stroke=E6DCFA" />
 </div>
 
 <div align="center">
