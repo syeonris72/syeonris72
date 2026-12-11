@@ -20,7 +20,7 @@ jobs:
 
       - name: Draw calendar
         env:
-          GH_TOKEN: ${{ secrets.PROFILE_CALENDAR_TOKEN || secrets.CALENDAR_TOKEN }}
+          GH_TOKEN: ${{ secrets.PROFILE_CONTRIBUTION || secrets.PROFILE_CALENDAR_TOKEN || secrets.CALENDAR_TOKEN }}
           LOGIN: ${{ github.repository_owner }}
         run: python scripts/contrib_calendar.py
 
