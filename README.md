@@ -99,29 +99,6 @@
   <img src="./contrib-calendar.svg" width="100%" />
 </div>
 
-<br>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <b>🫧 Organizations</b><br><br>
-      <a href="https://github.com/kwu-kdt-ai"><img src="https://github.com/kwu-kdt-ai.png" width="18" align="center" /> @kwu-kdt-ai</a><br>
-      <a href="https://github.com/champ-py-bigdata"><img src="https://github.com/champ-py-bigdata.png" width="18" align="center" /> @champ-py-bigdata</a>
-    </td>
-    <td width="50%" valign="top">
-      <b>🦋 Activity overview</b><br><br>
-      Contributed to
-      <a href="https://github.com/kwu-kdt-ai/seoul_bike">kwu-kdt-ai/seoul_bike</a>,
-      <a href="https://github.com/eunbipark0223-max/sleep_detector">eunbipark0223-max/sleep_detector</a>,
-      <a href="https://github.com/champ-py-bigdata/paljapick">champ-py-bigdata/paljapick</a>
-      and 4 other repositories
-      <br><br>
-      <img src="https://img.shields.io/badge/Commits-96%25-C3AEEF?style=flat-square" />
-      <img src="https://img.shields.io/badge/Pull%20requests-4%25-F2B5D4?style=flat-square" />
-    </td>
-  </tr>
-</table>
-
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:E6DCFA,50:FAEDF7,100:DBEBF8" width="100%" />
 </div>
