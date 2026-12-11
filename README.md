@@ -93,7 +93,7 @@
 
 <br>
 
-### 🩵 Contributions
+### 💜 Contributions
 
 <div align="center">
   <img src="https://ghchart.rshah.org/B9A3E8/syeonris72" width="100%" />
