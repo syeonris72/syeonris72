@@ -12,15 +12,15 @@ jobs:
   draw:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
       - name: Draw calendar
         env:
-          GH_TOKEN: ${{ secrets.CALENDAR_TOKEN }}
+          GH_TOKEN: ${{ secrets.PROFILE_CALENDAR_TOKEN || secrets.CALENDAR_TOKEN }}
           LOGIN: ${{ github.repository_owner }}
         run: python scripts/contrib_calendar.py
 
