@@ -16,10 +16,20 @@
 
 ### 🫧 About me
 
-- 🌷 Studying AI & Big Data
-- 🌙 Currently learning: Python, data analysis, machine learning
-- ☁️ Interested in: _write your interests here_
-- 💌 Reach me at: _your email or blog link_
+- 🌷 Learning to build AI-powered apps & web services in a **Big Data · AI full-stack bootcamp** (KWU KDT)
+- 🌙 Currently upgrading **PaljaPick** into a multi-agent + RAG chatbot
+- ☁️ Interested in: ML model serving, LLM agents & RAG, data-driven services
+- 💌 Reach me at: [syeonris72@gmail.com](mailto:syeonris72@gmail.com)
+
+<br>
+
+### 🌸 Projects
+
+| | Project | What it does | Built with |
+|:-:|---|---|---|
+| 💤 | [**Sleep Guard**](https://github.com/eunbipark0223-max/sleep_detector) | AI drowsy-driving detection & safety alert app (final project, team of 5) | Flutter · FastAPI · PyTorch · MediaPipe · LangChain |
+| 🚲 | [**Seoul Bike**](https://github.com/kwu-kdt-ai/seoul_bike) | Demand forecasting & rebalancing dashboard for Seoul's public bikes | FastAPI · MySQL · XGBoost · LightGBM · MLflow |
+| 🔮 | [**PaljaPick**](https://github.com/champ-py-bigdata/paljapick) | Saju (Korean fortune) counseling chatbot | Django · PostgreSQL · OpenAI · Docker |
 
 <br>
 
@@ -83,10 +93,10 @@
 
 <br>
 
-### 📊 GitHub Streak
+### 🗓️ Contributions
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=syeonris72&hide_border=true&border_radius=16&background=20,DBEBF8,FAEDF7,F3E9FC&ring=C3AEEF&fire=F2A7CB&currStreakNum=7A86B8&sideNums=7A86B8&currStreakLabel=9C86DC&sideLabels=9C86DC&dates=9AA3C7&stroke=E6DCFA" />
+  <img src="https://ghchart.rshah.org/B9A3E8/syeonris72" width="100%" />
 </div>
 
 <div align="center">
