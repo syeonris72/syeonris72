@@ -53,7 +53,6 @@ FONT = "font-family=\"-apple-system,'Segoe UI',Helvetica,Arial,sans-serif\""
 QUERY = """
 query($login: String!) {
   user(login: $login) {
-    organizations(first: 10) { nodes { login avatarUrl(size: 48) } }
     contributionsCollection {
       totalCommitContributions
       totalPullRequestContributions
@@ -61,7 +60,11 @@ query($login: String!) {
       totalPullRequestReviewContributions
       totalRepositoriesWithContributedCommits
       commitContributionsByRepository(maxRepositories: 25) {
-        repository { nameWithOwner isPrivate }
+        repository {
+          nameWithOwner
+          isPrivate
+          owner { __typename login avatarUrl(size: 48) }
+        }
         contributions { totalCount }
       }
       contributionCalendar {
@@ -72,39 +75,61 @@ query($login: String!) {
   }
 }"""
 
+# Listing organizations needs the read:org scope, so it is asked separately
+# and simply skipped when the token does not have it.
+ORG_QUERY = """
+query($login: String!) {
+  user(login: $login) { organizations(first: 10) { nodes { login avatarUrl(size: 48) } } }
+}"""
+
 
 # ---------------------------------------------------------------- data
 
-def fetch(login: str, token: str) -> dict:
+def graphql(query: str, login: str, token: str) -> dict:
     req = urllib.request.Request(
         "https://api.github.com/graphql",
-        data=json.dumps({"query": QUERY, "variables": {"login": login}}).encode(),
+        data=json.dumps({"query": query, "variables": {"login": login}}).encode(),
         headers={"Authorization": f"bearer {token}", "Content-Type": "application/json"},
     )
     try:
         with urllib.request.urlopen(req, timeout=30) as r:
-            body = json.load(r)
+            return json.load(r)
     except urllib.error.HTTPError as e:
         if e.code == 401:
             raise SystemExit("토큰이 거절됐어요 (401). 토큰 값이 정확한지, 만료되지 않았는지 확인해 주세요.")
         raise SystemExit(f"GitHub API 오류 {e.code}: {e.read().decode(errors='replace')[:300]}")
-    if "errors" in body:
-        raise SystemExit(f"GitHub API error: {body['errors']}")
 
-    user = body["data"]["user"]
-    cc = user["contributionsCollection"]
+
+def fetch(login: str, token: str) -> dict:
+    body = graphql(QUERY, login, token)
+    if "errors" in body or not body.get("data"):
+        raise SystemExit(f"GitHub API error: {body.get('errors')}")
+    cc = body["data"]["user"]["contributionsCollection"]
+
     repos = sorted(
         cc["commitContributionsByRepository"],
         key=lambda r: -r["contributions"]["totalCount"],
     )
     public = [r["repository"]["nameWithOwner"] for r in repos if not r["repository"]["isPrivate"]]
     total_repos = max(cc["totalRepositoriesWithContributedCommits"], len(repos))
+
+    # Organizations: the ones owning repositories you committed to, plus any the
+    # token is allowed to list directly.
+    orgs: dict[str, str] = {}
+    for r in repos:
+        owner = r["repository"]["owner"]
+        if owner["__typename"] == "Organization":
+            orgs.setdefault(owner["login"], owner["avatarUrl"])
+    try:
+        extra = graphql(ORG_QUERY, login, token)
+        for o in ((extra.get("data") or {}).get("user") or {}).get("organizations", {}).get("nodes", []):
+            orgs.setdefault(o["login"], o["avatarUrl"])
+    except SystemExit:
+        pass
+
     return {
         "calendar": cc["contributionCalendar"],
-        "orgs": [
-            {"login": o["login"], "avatar": avatar_data_uri(o["avatarUrl"])}
-            for o in user["organizations"]["nodes"]
-        ],
+        "orgs": [{"login": k, "avatar": avatar_data_uri(v)} for k, v in orgs.items()],
         "repos": public[:3],
         "other_repos": max(total_repos - min(len(public), 3), 0),
         "activity": {
@@ -345,7 +370,7 @@ def main() -> None:
         if not token:
             raise SystemExit(
                 "토큰이 비어 있어요. 저장소 Settings → Secrets and variables → Actions에 "
-                "PROFILE_CALENDAR_TOKEN (또는 CALENDAR_TOKEN) secret이 있는지 확인해 주세요."
+                "PROFILE_CONTRIBUTION (또는 PROFILE_CALENDAR_TOKEN) secret이 있는지 확인해 주세요."
             )
         data = fetch(os.environ["LOGIN"], token)
     with open(OUT, "w", encoding="utf-8") as f:
