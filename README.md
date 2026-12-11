@@ -16,10 +16,10 @@
 
 ### 🫧 About me
 
-- 🌷 Learning to build AI-powered apps & web services in a **Big Data · AI full-stack bootcamp** (KWU KDT)
+- 🌷 Building **AI-powered apps & web services**, from data and models to the full stack
 - 🌙 Currently upgrading **PaljaPick** into a multi-agent + RAG chatbot
-- ☁️ Interested in: ML model serving, LLM agents & RAG, data-driven services
-- 💌 Reach me at: [syeonris72@gmail.com](mailto:syeonris72@gmail.com)
+- ☁️ **Interested in**: ML model serving, LLM agents & RAG, data-driven services
+- 💌 **Reach me at**: [syeonris72@gmail.com](mailto:syeonris72@gmail.com)
 
 <br>
 
@@ -35,7 +35,7 @@
 
 ### 🎀 Tech Stack
 
-**Languages**  
+- **Languages**  
 <p>
   <img src="https://img.shields.io/badge/Python-9CC3EC?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F2B5D4?style=for-the-badge&logo=javascript&logoColor=white" />
@@ -44,7 +44,7 @@
   <img src="https://img.shields.io/badge/CSS-F2B5D4?style=for-the-badge&logo=css&logoColor=white" />
 </p>
 
-**AI · Machine Learning**  
+- **AI · Machine Learning**  
 <p>
   <img src="https://img.shields.io/badge/PyTorch-C3AEEF?style=for-the-badge&logo=pytorch&logoColor=white" />
   <img src="https://img.shields.io/badge/scikit--learn-9CC3EC?style=for-the-badge&logo=scikitlearn&logoColor=white" />
@@ -55,21 +55,21 @@
   <img src="https://img.shields.io/badge/MediaPipe-C3AEEF?style=for-the-badge&logo=mediapipe&logoColor=white" />
 </p>
 
-**LLM**  
+- **LLM**  
 <p>
   <img src="https://img.shields.io/badge/LangChain-9CC3EC?style=for-the-badge&logo=langchain&logoColor=white" />
   <img src="https://img.shields.io/badge/OpenAI%20API-F2B5D4?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Gemini-C3AEEF?style=for-the-badge&logo=googlegemini&logoColor=white" />
 </p>
 
-**Data**  
+- **Data**  
 <p>
   <img src="https://img.shields.io/badge/Pandas-9CC3EC?style=for-the-badge&logo=pandas&logoColor=white" />
   <img src="https://img.shields.io/badge/NumPy-F2B5D4?style=for-the-badge&logo=numpy&logoColor=white" />
   <img src="https://img.shields.io/badge/Jupyter-C3AEEF?style=for-the-badge&logo=jupyter&logoColor=white" />
 </p>
 
-**Backend · Database**  
+- **Backend · Database**  
 <p>
   <img src="https://img.shields.io/badge/FastAPI-9CC3EC?style=for-the-badge&logo=fastapi&logoColor=white" />
   <img src="https://img.shields.io/badge/Django-F2B5D4?style=for-the-badge&logo=django&logoColor=white" />
@@ -78,12 +78,12 @@
   <img src="https://img.shields.io/badge/PostgreSQL-F2B5D4?style=for-the-badge&logo=postgresql&logoColor=white" />
 </p>
 
-**App**  
+- **App**  
 <p>
   <img src="https://img.shields.io/badge/Flutter-C3AEEF?style=for-the-badge&logo=flutter&logoColor=white" />
 </p>
 
-**DevOps · Tools**  
+- **DevOps · Tools**  
 <p>
   <img src="https://img.shields.io/badge/Docker-9CC3EC?style=for-the-badge&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub%20Actions-F2B5D4?style=for-the-badge&logo=githubactions&logoColor=white" />
@@ -93,7 +93,7 @@
 
 <br>
 
-### 🗓️ Contributions
+### 🩵 Contributions
 
 <div align="center">
   <img src="https://ghchart.rshah.org/B9A3E8/syeonris72" width="100%" />
