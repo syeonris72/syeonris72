@@ -1,4 +1,4 @@
-# Suyeon (syeonris72) · AI · 웹 개발자
+## 장수연 (syeonris72) · AI · 웹 개발자
 
 > 데이터와 모델부터 풀스택까지, AI 기반 앱과 웹 서비스를 만들고 있습니다.
 > 요즘은 **팔자픽(PaljaPick)** 을 멀티 에이전트 + RAG 챗봇으로 고도화하고 있습니다.
@@ -17,9 +17,9 @@
 
 | 프로젝트 | 설명 | 기술 |
 |---|---|---|
-| [**Sleep Guard**](https://github.com/eunbipark0223-max/sleep_detector) | AI 졸음운전 감지 및 안전 알림 앱 | Flutter · FastAPI · PyTorch · MediaPipe · LangChain |
-| [**Seoul Bike**](https://github.com/kwu-kdt-ai/seoul_bike) | 서울시 공공자전거(따릉이) 수요 예측 및 재배치 대시보드 | FastAPI · MySQL · XGBoost · LightGBM · MLflow |
-| [**팔자픽 (PaljaPick)**](https://github.com/champ-py-bigdata/paljapick) | 사주 상담 챗봇 | Django · PostgreSQL · OpenAI · Docker |
+| [**sleep_detector**](https://github.com/eunbipark0223-max/sleep_detector) | AI 졸음운전 감지 및 안전 알림 앱 | Flutter · FastAPI · PyTorch · MediaPipe · LangChain |
+| [**seoul_bike**](https://github.com/kwu-kdt-ai/seoul_bike) | 서울시 공공자전거(따릉이) 수요 예측 및 재배치 대시보드 | FastAPI · MySQL · XGBoost · LightGBM · MLflow |
+| [**paljapick**](https://github.com/champ-py-bigdata/paljapick) | 사주 상담 챗봇 | Django · PostgreSQL · OpenAI · Docker |
 
 ---
 
