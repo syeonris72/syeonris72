@@ -25,17 +25,16 @@
 
 ## 🩵 Research
 
-**[ko-rag-lift](https://github.com/syeonris72/ko-rag-lift)** · 개인 연구 · 진행 중
+### **[ko-rag-lift](https://github.com/syeonris72/ko-rag-lift)** · 개인 연구 · 진행 중
 
-한국어 문서 QA에서 RAG와 멀티 에이전트 구조가 정확도에 얼마나 기여하는지(lift)를 측정하는 연구입니다.
+> 한국어 문서 QA에서 RAG와 멀티 에이전트 구조가 정확도에 얼마나 기여하는지(lift)를 측정하는 연구입니다.
 
 - **비교 구조**: 근거 없이 답변(S0) · 기본 RAG(S1) · 에이전트형 RAG(S2) · 멀티 에이전트(S3)
 - **근거 잡음 조건**: 정답 근거만(N0) · 실제 검색 상위 8개(N1) · 방해 조각 추가(N2)
 - **측정**: lift = Acc(구조) − Acc(S1), 같은 모델 · 같은 잡음 조건에서 문항 bootstrap 95% 신뢰구간
 - **데이터**: KCL MCQA(1차 파일럿), Allganize RAG-Evaluation-Dataset-KO(2차 파일럿 예정)
 - **현재 단계**: 파이프라인 구현 중
-
-<img src="https://img.shields.io/badge/Python-9CC3EC?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/OpenAI-F2B5D4?style=flat-square" alt="OpenAI" /> <img src="https://img.shields.io/badge/Hugging%20Face-C3AEEF?style=flat-square&logo=huggingface&logoColor=white" alt="Hugging Face" /> <img src="https://img.shields.io/badge/Sentence%20Transformers-9CC3EC?style=flat-square" alt="Sentence Transformers" /> <img src="https://img.shields.io/badge/FAISS-F2B5D4?style=flat-square" alt="FAISS" /> <img src="https://img.shields.io/badge/Pandas-C3AEEF?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" /> <img src="https://img.shields.io/badge/SciPy-9CC3EC?style=flat-square&logo=scipy&logoColor=white" alt="SciPy" />
+- **기술**: <img src="https://img.shields.io/badge/Python-9CC3EC?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/OpenAI-C3AEEF?style=flat-square" alt="OpenAI" /> <img src="https://img.shields.io/badge/Hugging%20Face-C3AEEF?style=flat-square&logo=huggingface&logoColor=white" alt="Hugging Face" /> <img src="https://img.shields.io/badge/Sentence%20Transformers-9CC3EC?style=flat-square" alt="Sentence Transformers" /> <img src="https://img.shields.io/badge/FAISS-F2B5D4?style=flat-square" alt="FAISS" /> <img src="https://img.shields.io/badge/Pandas-C3AEEF?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" /> <img src="https://img.shields.io/badge/SciPy-9CC3EC?style=flat-square&logo=scipy&logoColor=white" alt="SciPy" />
 
 ---
 
