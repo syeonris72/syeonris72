@@ -57,4 +57,4 @@
 
 - **이메일**: <syeonris72@gmail.com>
 - **GitHub**: [github.com/syeonris72](https://github.com/syeonris72)
-- **Blog**: 
+- **Blog**: [tistory](https://syeonris72.tistory.com/) & [velog](https://velog.io/@syeonris72) 
