@@ -1,11 +1,11 @@
-## 장수연 (syeonris72) · AI · 웹 개발자
+## 장수연 (syeonris72)
 
 > 데이터와 모델부터 풀스택까지, AI 기반 앱과 웹 서비스를 만들고 있습니다.
 > 요즘은 **팔자픽(PaljaPick)** 을 멀티 에이전트 + RAG 챗봇으로 고도화하고 있습니다.
 
 ---
 
-## 🙋‍♀️ Introduce
+## 🩵 Introduce
 
 데이터 수집과 전처리, 모델 학습, 그리고 백엔드와 앱을 통한 서비스까지 AI 서비스의 전 과정을 다루고 있습니다.
 
@@ -13,7 +13,7 @@
 
 ---
 
-## 📂 Projects
+## 🩷 Projects
 
 | 프로젝트 | 설명 | 기술 |
 |---|---|---|
@@ -23,7 +23,7 @@
 
 ---
 
-## 🛠 Tech Stack
+## 🩵 Tech Stack
 
 | 분야 | 기술 |
 |---|---|
@@ -37,7 +37,8 @@
 
 ---
 
-## 🔗 Links
+## 🩷 Links
 
-- 📧 **이메일**: <syeonris72@gmail.com>
-- 🐙 **GitHub**: [github.com/syeonris72](https://github.com/syeonris72)
+- **이메일**: <syeonris72@gmail.com>
+- **GitHub**: [github.com/syeonris72](https://github.com/syeonris72)
+- **Blog**: 
