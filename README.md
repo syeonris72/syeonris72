@@ -25,70 +25,15 @@
 
 ## 🩵 Tech Stack
 
-**언어**  
-<p>
-  <img src="https://img.shields.io/badge/Python-9CC3EC?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F2B5D4?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Dart-C3AEEF?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
-  <img src="https://img.shields.io/badge/HTML5-9CC3EC?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS-F2B5D4?style=for-the-badge&logo=css&logoColor=white" alt="CSS" />
-</p>
-
-**AI · 머신러닝**  
-<p>
-  <img src="https://img.shields.io/badge/PyTorch-C3AEEF?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/scikit--learn-9CC3EC?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/XGBoost-F2B5D4?style=for-the-badge" alt="XGBoost" />
-  <img src="https://img.shields.io/badge/LightGBM-C3AEEF?style=for-the-badge" alt="LightGBM" />
-  <img src="https://img.shields.io/badge/MLflow-9CC3EC?style=for-the-badge&logo=mlflow&logoColor=white" alt="MLflow" />
-  <img src="https://img.shields.io/badge/OpenCV-F2B5D4?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/MediaPipe-C3AEEF?style=for-the-badge&logo=mediapipe&logoColor=white" alt="MediaPipe" />
-</p>
-
-**LLM**  
-<p>
-  <img src="https://img.shields.io/badge/LangChain-9CC3EC?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/OpenAI%20API-F2B5D4?style=for-the-badge" alt="OpenAI API" />
-  <img src="https://img.shields.io/badge/Gemini-C3AEEF?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
-</p>
-
-**데이터**  
-<p>
-  <img src="https://img.shields.io/badge/Pandas-9CC3EC?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-F2B5D4?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Jupyter-C3AEEF?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
-</p>
-
-**백엔드 · DB**  
-<p>
-  <img src="https://img.shields.io/badge/FastAPI-9CC3EC?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Django-F2B5D4?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
-  <img src="https://img.shields.io/badge/SQLAlchemy-C3AEEF?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
-  <img src="https://img.shields.io/badge/MySQL-9CC3EC?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/PostgreSQL-F2B5D4?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-</p>
-
-**앱**  
-<p>
-  <img src="https://img.shields.io/badge/Flutter-C3AEEF?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
-</p>
-
-**DevOps · 도구**  
-<p>
-  <img src="https://img.shields.io/badge/Docker-9CC3EC?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-F2B5D4?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Railway-C3AEEF?style=for-the-badge&logo=railway&logoColor=white" alt="Railway" />
-  <img src="https://img.shields.io/badge/Git-9CC3EC?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</p>
-
----|---|
-| 언어 | Python · JavaScript · Dart · HTML · CSS |
-| AI · 머신러닝 | PyTorch · scikit-learn · XGBoost · LightGBM · MLflow · OpenCV · MediaPipe |
-| LLM | LangChain · OpenAI API · Gemini |
-| 데이터 | Pandas · NumPy · Jupyter |
-| 백엔드 · DB | FastAPI · Django · SQLAlchemy · MySQL · PostgreSQL |
-| 앱 | Flutter |
-| DevOps · 도구 | Docker · GitHub Actions · Railway · Git |
+| 분야 | 기술 |
+|---|---|
+| **언어** | <img src="https://img.shields.io/badge/Python-9CC3EC?style=flat&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/JavaScript-F2B5D4?style=flat&logo=javascript&logoColor=white" alt="JavaScript" /> <img src="https://img.shields.io/badge/Dart-C3AEEF?style=flat&logo=dart&logoColor=white" alt="Dart" /> <img src="https://img.shields.io/badge/HTML5-9CC3EC?style=flat&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS-F2B5D4?style=flat&logo=css&logoColor=white" alt="CSS" /> |
+| **AI · 머신러닝** | <img src="https://img.shields.io/badge/PyTorch-C3AEEF?style=flat&logo=pytorch&logoColor=white" alt="PyTorch" /> <img src="https://img.shields.io/badge/scikit--learn-9CC3EC?style=flat&logo=scikitlearn&logoColor=white" alt="scikit-learn" /> <img src="https://img.shields.io/badge/XGBoost-F2B5D4?style=flat" alt="XGBoost" /> <img src="https://img.shields.io/badge/LightGBM-C3AEEF?style=flat" alt="LightGBM" /> <img src="https://img.shields.io/badge/MLflow-9CC3EC?style=flat&logo=mlflow&logoColor=white" alt="MLflow" /> <img src="https://img.shields.io/badge/OpenCV-F2B5D4?style=flat&logo=opencv&logoColor=white" alt="OpenCV" /> <img src="https://img.shields.io/badge/MediaPipe-C3AEEF?style=flat&logo=mediapipe&logoColor=white" alt="MediaPipe" /> |
+| **LLM** | <img src="https://img.shields.io/badge/LangChain-9CC3EC?style=flat&logo=langchain&logoColor=white" alt="LangChain" /> <img src="https://img.shields.io/badge/OpenAI%20API-F2B5D4?style=flat" alt="OpenAI API" /> <img src="https://img.shields.io/badge/Gemini-C3AEEF?style=flat&logo=googlegemini&logoColor=white" alt="Gemini" /> |
+| **데이터** | <img src="https://img.shields.io/badge/Pandas-9CC3EC?style=flat&logo=pandas&logoColor=white" alt="Pandas" /> <img src="https://img.shields.io/badge/NumPy-F2B5D4?style=flat&logo=numpy&logoColor=white" alt="NumPy" /> <img src="https://img.shields.io/badge/Jupyter-C3AEEF?style=flat&logo=jupyter&logoColor=white" alt="Jupyter" /> |
+| **백엔드 · DB** | <img src="https://img.shields.io/badge/FastAPI-9CC3EC?style=flat&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/Django-F2B5D4?style=flat&logo=django&logoColor=white" alt="Django" /> <img src="https://img.shields.io/badge/SQLAlchemy-C3AEEF?style=flat&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" /> <img src="https://img.shields.io/badge/MySQL-9CC3EC?style=flat&logo=mysql&logoColor=white" alt="MySQL" /> <img src="https://img.shields.io/badge/PostgreSQL-F2B5D4?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL" /> |
+| **앱** | <img src="https://img.shields.io/badge/Flutter-C3AEEF?style=flat&logo=flutter&logoColor=white" alt="Flutter" /> |
+| **DevOps · 도구** | <img src="https://img.shields.io/badge/Docker-9CC3EC?style=flat&logo=docker&logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/GitHub%20Actions-F2B5D4?style=flat&logo=githubactions&logoColor=white" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/Railway-C3AEEF?style=flat&logo=railway&logoColor=white" alt="Railway" /> <img src="https://img.shields.io/badge/Git-9CC3EC?style=flat&logo=git&logoColor=white" alt="Git" /> |
 
 ---
 
