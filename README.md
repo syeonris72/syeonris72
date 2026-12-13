@@ -37,12 +37,6 @@
 
 ---
 
-## 📈 Contributions
-
-<img src="./contrib-calendar.svg" width="100%" />
-
----
-
 ## 🔗 Links
 
 - 📧 **이메일**: <syeonris72@gmail.com>
