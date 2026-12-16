@@ -37,7 +37,7 @@
 
 ## 🩵 Research
 
-### **[ko-rag-lift](https://github.com/syeonris72/ko-rag-lift)** · 개인 연구 · 진행 중
+### **[ko-rag-lift](https://github.com/syeonris72/ko-rag-lift)** | 개인 연구 | 진행 중
 
 > 한국어 문서 QA에서 RAG와 멀티 에이전트 구조가 정확도에 얼마나 기여하는지(lift)를 측정하는 연구입니다.
 
@@ -46,7 +46,7 @@
 - **측정**: lift = Acc(구조) − Acc(S1), 같은 모델 · 같은 잡음 조건에서 문항 bootstrap 95% 신뢰구간
 - **데이터**: KCL MCQA(1차 파일럿), Allganize RAG-Evaluation-Dataset-KO(2차 파일럿 예정)
 - **현재 단계**: 파이프라인 구현 중
-- **연구 기록**: [velog 「한국어 RAG 구조 기여도 연구」 시리즈](https://velog.io/@syeonris72)
+- **연구 기록**: [Velog](https://velog.io/@syeonris72/series/ko-rag-lift)
 - **기술**: <img src="https://img.shields.io/badge/Python-9CC3EC?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/OpenAI-C3AEEF?style=flat-square" alt="OpenAI" /> <img src="https://img.shields.io/badge/Hugging%20Face-C3AEEF?style=flat-square&logo=huggingface&logoColor=white" alt="Hugging Face" /> <img src="https://img.shields.io/badge/Sentence%20Transformers-9CC3EC?style=flat-square" alt="Sentence Transformers" /> <img src="https://img.shields.io/badge/FAISS-F2B5D4?style=flat-square" alt="FAISS" /> <img src="https://img.shields.io/badge/Pandas-C3AEEF?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" /> <img src="https://img.shields.io/badge/SciPy-9CC3EC?style=flat-square&logo=scipy&logoColor=white" alt="SciPy" />
 
 ---
@@ -67,7 +67,7 @@
 
 ## 🩵 Links
 
-- **이메일**: <syeonris72@gmail.com>
-- **GitHub**: [github.com/syeonris72](https://github.com/syeonris72)
-- **Blog**: [tistory](https://syeonris72.tistory.com/) & [velog](https://velog.io/@syeonris72)
+- 📤 <syeonris72@gmail.com>
+- 🔗 [GitHub](https://github.com/syeonris72)
+- 🔗 [Tistory](https://syeonris72.tistory.com/) & [Velog](https://velog.io/@syeonris72)
 - **KDT 과정 팀 사이트**: [kwu-kdt-ai.github.io](https://kwu-kdt-ai.github.io)
