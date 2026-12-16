@@ -1,7 +1,8 @@
 ## 장수연 (syeonris72)
 
 > 데이터와 모델부터 풀스택까지, AI 기반 앱과 웹 서비스를 만들고 있습니다.
-> 요즘은 **팔자픽(PaljaPick)** 을 멀티 에이전트 + RAG 챗봇으로 고도화하고, 한국어 RAG 구조 기여도 연구를 진행하고 있습니다.
+> 
+> 요즘은 [**paljapick**](https://github.com/champ-py-bigdata/paljapick)을 멀티 에이전트와 RAG 챗봇으로 고도화하고, [한국어 RAG 구조 기여도 연구](https://github.com/syeonris72/ko-rag-lift)를 진행하고 있습니다.
 
 ---
 
@@ -9,45 +10,39 @@
 
 데이터 수집과 전처리, 모델 학습, 그리고 백엔드와 앱을 통한 서비스까지 AI 서비스의 전 과정을 다루고 있습니다.
 
-- **관심 분야**: LLM 에이전트 & RAG, ML 모델 서빙, 데이터 기반 서비스
-- **교육**: K-디지털 트레이닝 「빅데이터 기반 AI 활용 앱 & 웹 개발자 (풀스택)」 과정 · [과정 팀 사이트](https://kwu-kdt-ai.github.io)
+- LLM 에이전트 & RAG
+- ML 모델 서빙
+- 데이터 기반 서비스
 
 ---
 
 ## 🩷 Projects
 
-| 프로젝트 | 설명 | 형태 · 역할 | 기술 |
+🔗 [K-디지털 트레이닝 과정 프로젝트](https://kwu-kdt-ai.github.io)
+
+| 프로젝트 | 설명 | 역할 | 기술 |
 |---|---|---|---|
-| [**paljapick**](https://github.com/champ-py-bigdata/paljapick) | 주제별 고민을 만세력 계산 엔진과 명리 RAG와 멀티 에이전트로 풀어내는 사주 상담 챗봇 | 팀 프로젝트 이후 **1인 고도화**<br/>만세력 엔진 · 명리 지식 문서 · RAG · 에이전트 그래프 · 스트리밍 · 평가 | <img src="https://img.shields.io/badge/Django-9CC3EC?style=flat-square&logo=django&logoColor=white" alt="Django" /> <img src="https://img.shields.io/badge/PostgreSQL-F2B5D4?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/LangGraph-C3AEEF?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph" /> <img src="https://img.shields.io/badge/OpenAI-9CC3EC?style=flat-square" alt="OpenAI" /> <img src="https://img.shields.io/badge/Docker-F2B5D4?style=flat-square&logo=docker&logoColor=white" alt="Docker" /> |
-| [**sleep_detector**](https://github.com/eunbipark0223-max/sleep_detector) | 스마트폰 · 서버 AI 졸음 판정과 경고 · 휴게 안내 · 관리자 관제를 지원하는 운전자 안전 서비스 | 5인 팀 · KDT 파이널 프로젝트<br/>EDA · CNN 학습 · LLM · RAG 규정 챗봇 · 음성 퀴즈 · 졸음쉼터 지도 | <img src="https://img.shields.io/badge/Flutter-9CC3EC?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" /> <img src="https://img.shields.io/badge/FastAPI-F2B5D4?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/PyTorch-C3AEEF?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" /> <img src="https://img.shields.io/badge/MediaPipe-9CC3EC?style=flat-square&logo=mediapipe&logoColor=white" alt="MediaPipe" /> <img src="https://img.shields.io/badge/LangChain-F2B5D4?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" /> |
-| [**seoul_bike**](https://github.com/kwu-kdt-ai/seoul_bike) | 서울시 따릉이 수요 예측 모델과 회원 · 기사 · 관리자 맞춤형 재배치 지원 웹 서비스 | 5인 팀 · **PM**<br/>데이터 수집 · ML 모델링 · FastAPI 백엔드 · 모델 서빙 · 배포 | <img src="https://img.shields.io/badge/FastAPI-9CC3EC?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/MySQL-F2B5D4?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" /> <img src="https://img.shields.io/badge/XGBoost-C3AEEF?style=flat-square" alt="XGBoost" /> <img src="https://img.shields.io/badge/LightGBM-9CC3EC?style=flat-square" alt="LightGBM" /> <img src="https://img.shields.io/badge/MLflow-F2B5D4?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow" /> |
-
-<details>
-<summary><b>프로젝트별 주요 결과</b></summary>
-
-| 프로젝트 | 결과 |
-|---|---|
-| **paljapick** | 만세력 엔진 천문연 음양력 92일 · 절기 시각 1분 이내 일치 · 명리 지식 문서 31개 · 하이브리드 검색 Recall@5 0.967(오프라인 평가) · 테스트 737개 |
-| **sleep_detector** | CNN 눈 판정 정확도 94.2% (반쯤 감은 눈 포함) · RAG 도입으로 규정 질문 정답률 16% ⇒ 94% · 지어낸 조항 26개 ⇒ 0개 |
-| **seoul_bike** | 2024년 따릉이 대여 · 반납 이력 약 2,820만 행 분석 · 시계열 맞춤 스태킹 앙상블 · MLflow + Supabase 모델 관리 |
-
-</details>
+| [**paljapick**](https://github.com/champ-py-bigdata/paljapick) | 주제별 고민을 만세력 계산 엔진과 명리 RAG와 멀티 에이전트로 풀어내는 사주 상담 챗봇 | 만세력 엔진 · 명리 지식 문서 · RAG · 에이전트 그래프 · 스트리밍 · 평가 | <img src="https://img.shields.io/badge/Django-9CC3EC?style=flat-square&logo=django&logoColor=white" alt="Django" /> <img src="https://img.shields.io/badge/PostgreSQL-F2B5D4?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/LangGraph-C3AEEF?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph" /> <img src="https://img.shields.io/badge/OpenAI-9CC3EC?style=flat-square" alt="OpenAI" /> <img src="https://img.shields.io/badge/Docker-F2B5D4?style=flat-square&logo=docker&logoColor=white" alt="Docker" /> |
+| [**sleep_detector**](https://github.com/eunbipark0223-max/sleep_detector) | 스마트폰 · 서버 AI 졸음 판정과 경고 · 휴게 안내 · 관리자 관제를 지원하는 운전자 안전 서비스 | EDA · CNN 학습 · LLM · RAG 규정 챗봇 · 음성 퀴즈 · 졸음쉼터 지도 | <img src="https://img.shields.io/badge/Flutter-9CC3EC?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" /> <img src="https://img.shields.io/badge/FastAPI-F2B5D4?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/PyTorch-C3AEEF?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" /> <img src="https://img.shields.io/badge/MediaPipe-9CC3EC?style=flat-square&logo=mediapipe&logoColor=white" alt="MediaPipe" /> <img src="https://img.shields.io/badge/LangChain-F2B5D4?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" /> |
+| [**seoul_bike**](https://github.com/kwu-kdt-ai/seoul_bike) | 서울시 따릉이 수요 예측 모델과 회원 · 기사 · 관리자 맞춤형 재배치 지원 웹 서비스 | 데이터 수집 · ML 모델링 · FastAPI 백엔드 · 모델 서빙 · 배포 | <img src="https://img.shields.io/badge/FastAPI-9CC3EC?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/MySQL-F2B5D4?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" /> <img src="https://img.shields.io/badge/XGBoost-C3AEEF?style=flat-square" alt="XGBoost" /> <img src="https://img.shields.io/badge/LightGBM-9CC3EC?style=flat-square" alt="LightGBM" /> <img src="https://img.shields.io/badge/MLflow-F2B5D4?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow" /> |
 
 ---
 
 ## 🩵 Research
 
-### **[ko-rag-lift](https://github.com/syeonris72/ko-rag-lift)** | 개인 연구 | 진행 중
+### **[한국어 RAG 구조 기여도 연구](https://github.com/syeonris72/ko-rag-lift)**
 
-> 한국어 문서 QA에서 RAG와 멀티 에이전트 구조가 정확도에 얼마나 기여하는지(lift)를 측정하는 연구입니다.
+> 한국어 문서 QA에서 RAG와 멀티 에이전트 구조가 정확도에 얼마나 기여하는지(lift)를 측정하는 개인 연구입니다.
 
-- **비교 구조**: 근거 없이 답변(S0) · 기본 RAG(S1) · 에이전트형 RAG(S2) · 멀티 에이전트(S3)
-- **근거 잡음 조건**: 정답 근거만(N0) · 실제 검색 상위 8개(N1) · 방해 조각 추가(N2)
-- **측정**: lift = Acc(구조) − Acc(S1), 같은 모델 · 같은 잡음 조건에서 문항 bootstrap 95% 신뢰구간
-- **데이터**: KCL MCQA(1차 파일럿), Allganize RAG-Evaluation-Dataset-KO(2차 파일럿 예정)
-- **현재 단계**: 파이프라인 구현 중
-- **연구 기록**: [Velog](https://velog.io/@syeonris72/series/ko-rag-lift)
-- **기술**: <img src="https://img.shields.io/badge/Python-9CC3EC?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/OpenAI-C3AEEF?style=flat-square" alt="OpenAI" /> <img src="https://img.shields.io/badge/Hugging%20Face-C3AEEF?style=flat-square&logo=huggingface&logoColor=white" alt="Hugging Face" /> <img src="https://img.shields.io/badge/Sentence%20Transformers-9CC3EC?style=flat-square" alt="Sentence Transformers" /> <img src="https://img.shields.io/badge/FAISS-F2B5D4?style=flat-square" alt="FAISS" /> <img src="https://img.shields.io/badge/Pandas-C3AEEF?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" /> <img src="https://img.shields.io/badge/SciPy-9CC3EC?style=flat-square&logo=scipy&logoColor=white" alt="SciPy" />
+🔗 [한국어 RAG 구조 기여도 연구 기록 | Velog](https://velog.io/@syeonris72/series/ko-rag-lift)
+
+|  | 내용 |
+|---|---|
+| **비교 구조** | 근거 없이 답변(S0) · 기본 RAG(S1) · 에이전트형 RAG(S2) · 멀티 에이전트(S3) |
+| **근거 잡음 조건** | 정답 근거만(N0) · 실제 검색 상위 8개(N1) · 방해 조각 추가(N2) |
+| **측정** | `lift = Acc(구조) − Acc(S1)`, 같은 모델 · 같은 잡음 조건에서 문항 bootstrap 95% 신뢰구간 |
+| **데이터** | KCL MCQA(1차 파일럿), Allganize RAG-Evaluation-Dataset-KO(2차 파일럿 예정) |
+| **기술** | <img src="https://img.shields.io/badge/Python-9CC3EC?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/OpenAI-C3AEEF?style=flat-square" alt="OpenAI" /> <img src="https://img.shields.io/badge/Hugging%20Face-C3AEEF?style=flat-square&logo=huggingface&logoColor=white" alt="Hugging Face" /> <img src="https://img.shields.io/badge/Sentence%20Transformers-9CC3EC?style=flat-square" alt="Sentence Transformers" /> <img src="https://img.shields.io/badge/FAISS-F2B5D4?style=flat-square" alt="FAISS" /> <img src="https://img.shields.io/badge/Pandas-C3AEEF?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" /> <img src="https://img.shields.io/badge/SciPy-9CC3EC?style=flat-square&logo=scipy&logoColor=white" alt="SciPy" /> |
 
 ---
 
@@ -67,7 +62,6 @@
 
 ## 🩵 Links
 
-- 📤 <syeonris72@gmail.com>
-- 🔗 [GitHub](https://github.com/syeonris72)
-- 🔗 [Tistory](https://syeonris72.tistory.com/) & [Velog](https://velog.io/@syeonris72)
-- **KDT 과정 팀 사이트**: [kwu-kdt-ai.github.io](https://kwu-kdt-ai.github.io)
+- **E-mail**: <syeonris72@gmail.com>
+- **GitHub**: [@syeonris72](https://github.com/syeonris72)
+- **Blog**: [Tistory](https://syeonris72.tistory.com/) & [Velog](https://velog.io/@syeonris72)
