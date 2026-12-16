@@ -2,7 +2,7 @@
 
 > 데이터와 모델부터 풀스택까지, AI 기반 앱과 웹 서비스를 만들고 있습니다.
 > 
-> 요즘은 [**paljapick**](https://github.com/champ-py-bigdata/paljapick)을 멀티 에이전트와 RAG 챗봇으로 고도화하고, [한국어 RAG 구조 기여도 연구](https://github.com/syeonris72/ko-rag-lift)를 진행하고 있습니다.
+> 요즘은 [**paljapick**](https://github.com/champ-py-bigdata/paljapick)을 멀티 에이전트와 RAG 챗봇으로 고도화하고, [**한국어 RAG 구조 기여도 연구**](https://github.com/syeonris72/ko-rag-lift)를 진행하고 있습니다.
 
 ---
 
