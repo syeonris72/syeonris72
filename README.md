@@ -33,12 +33,14 @@
 ### **[한국어 RAG 구조 기여도 연구](https://github.com/syeonris72/ko-rag-lift)**
 
 > 한국어 문서 QA에서 RAG와 멀티 에이전트 구조가 정확도에 얼마나 기여하는지(lift)를 측정하는 개인 연구입니다.
+>
+> 현재 파이프라인 구현 (구조 · 프롬프트 단계) 중입니다.
 
 🔗 [한국어 RAG 구조 기여도 연구 기록 | Velog](https://velog.io/@syeonris72/series/ko-rag-lift)
 
 |  | 내용 |
 |---|---|
-| **비교 구조** | 근거 없이 답변(S0) · 기본 RAG(S1) · 에이전트형 RAG(S2) · 멀티 에이전트(S3) |
+| **비교 구조** | 근거 없는 답변(S0) · 기본 RAG(S1) · 에이전틱 RAG(S2) · 멀티 에이전트 RAG(S3) · 토큰 예산을 맞춘 변형(S1-B · S2-B) |
 | **근거 잡음 조건** | 정답 근거만(N0) · 실제 검색 상위 8개(N1) · 방해 조각 추가(N2) |
 | **측정** | `lift = Acc(구조) − Acc(S1)`, 같은 모델 · 같은 잡음 조건에서 문항 bootstrap 95% 신뢰구간 |
 | **데이터** | KCL MCQA(1차 파일럿), Allganize RAG-Evaluation-Dataset-KO(2차 파일럿 예정) |
