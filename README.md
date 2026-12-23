@@ -1,3 +1,5 @@
+<img src=""C:\Users\syeonris\Pictures\배경화면.JPG"" alt="배경화면" />
+
 ## 장수연 (syeonris72)
 
 > 데이터와 모델부터 풀스택까지, AI 기반 앱과 웹 서비스를 만들고 있습니다.
