@@ -1,4 +1,4 @@
-<img src="images/background.jpg" alt="배경화면" />
+<img src="images/background.png" alt="배경화면" />
 
 ## 장수연 (syeonris72)
 
