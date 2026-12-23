@@ -1,4 +1,4 @@
-<img src=""C:\Users\syeonris\Pictures\배경화면.JPG"" alt="배경화면" />
+<img src="images/background.jpg" alt="배경화면" />
 
 ## 장수연 (syeonris72)
 
