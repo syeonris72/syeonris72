@@ -69,3 +69,5 @@
 - **E-mail**: <syeonris72@gmail.com>
 - **GitHub**: [@syeonris72](https://github.com/syeonris72)
 - **Blog**: [Tistory](https://syeonris72.tistory.com/) & [Velog](https://velog.io/@syeonris72)
+
+<img src="images/background-bottom.png" alt="배경화면" />
