@@ -1,5 +1,3 @@
-<img src="images/background.png" alt="배경화면" />
-
 ## 장수연 (syeonris72)
 
 > 데이터와 모델부터 풀스택까지, AI 기반 앱과 웹 서비스를 만들고 있습니다.
@@ -69,5 +67,3 @@
 - **E-mail**: <syeonris72@gmail.com>
 - **GitHub**: [@syeonris72](https://github.com/syeonris72)
 - **Blog**: [Tistory](https://syeonris72.tistory.com/) & [Velog](https://velog.io/@syeonris72)
-
-<img src="images/background-bottom.png" alt="배경화면" />
